@@ -18,6 +18,6 @@ The compiler processes assembly source files and produces corresponding output f
 This project was developed for educational purposes and follows the specifications provided in the course assignment.
 
 ## Author
-David Hodush  
+David Hodush & Adi Ben Shimol
 GitHub: https://github.com/DAVIDHODUSH
 LinkedIn: https://www.linkedin.com/in/david-hodush-a195ba317/
